@@ -1,0 +1,47 @@
+/* Shared desktop and mobile layouts come from the AcadHomepage stylesheet. */
+.author__name::before { content: none; }
+.author__avatar img {
+  aspect-ratio: 1279 / 1784;
+  object-fit: cover;
+}
+@media (min-width: 57.8125em) {
+  .author__avatar img {
+    box-sizing: content-box;
+    width: calc(100% - 12px);
+    max-width: 163px;
+  }
+}
+#about { padding-top: .5em; }
+.author__urls .affiliation { white-space: normal; margin-bottom: 1em; }
+.page__content > section, #notice { scroll-margin-top: 4.25rem; }
+.page__content .section-title {
+  margin: 1em 0 .5em;
+  padding-bottom: .5em;
+  border-bottom: 1px solid #f2f3f3;
+  font-size: 1.4em;
+}
+.news-box {
+  max-height: 250px;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid #eaeaea;
+  background: #fdfdfd;
+}
+.news-box ul { margin: 0; padding-left: 1.2em; }
+.paper-figure { display: block; width: 100%; max-width: 400px; }
+.paper-figure img { width: 100%; height: auto; }
+.paper-title { font: inherit; margin: 0 0 .5em; }
+.paper-points {
+  margin-top: 1.4em;
+  padding-top: .75em;
+  border-top: 1px solid #f2f3f3;
+}
+.greedy-nav:not([data-ready]) .visible-links { display: flex; flex-wrap: wrap; }
+.navicon { display: block; }
+.greedy-nav button:focus-visible, a:focus-visible { outline: 2px solid #224b8d; outline-offset: 2px; }
+@media (max-width: 27.5em) {
+  .author__urls_sm { display: grid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
